@@ -1,0 +1,73 @@
+export const courses = [
+  {
+    id: "1",
+    title: "Full Stack Web Development",
+    description:
+      "Master modern web development with React, Node.js, and database technologies. Build real-world applications from scratch.",
+    duration: "6 months",
+    students: 1250,
+    rating: 4.8,
+    price: "$2,999",
+    image: "/placeholder.svg?height=250&width=400",
+    category: "IT Training",
+  },
+  {
+    id: "2",
+    title: "Commercial Pilot License",
+    description:
+      "Comprehensive aviation training program to obtain your commercial pilot license with experienced flight instructors.",
+    duration: "12 months",
+    students: 450,
+    rating: 4.9,
+    price: "$45,000",
+    image: "/placeholder.svg?height=250&width=400",
+    category: "Aviation",
+  },
+  {
+    id: "3",
+    title: "Digital Marketing Mastery",
+    description:
+      "Learn SEO, social media marketing, PPC advertising, and analytics to become a digital marketing expert.",
+    duration: "4 months",
+    students: 890,
+    rating: 4.7,
+    price: "$1,899",
+    image: "/placeholder.svg?height=250&width=400",
+    category: "Business",
+  },
+  {
+    id: "4",
+    title: "Data Science & Analytics",
+    description: "Master Python, machine learning, and data visualization to become a skilled data scientist.",
+    duration: "8 months",
+    students: 670,
+    rating: 4.8,
+    price: "$3,499",
+    image: "/placeholder.svg?height=250&width=400",
+    category: "IT Training",
+  },
+  {
+    id: "5",
+    title: "Project Management Professional",
+    description:
+      "Prepare for PMP certification with comprehensive project management training and real-world case studies.",
+    duration: "3 months",
+    students: 520,
+    rating: 4.6,
+    price: "$1,599",
+    image: "/placeholder.svg?height=250&width=400",
+    category: "Business",
+  },
+  {
+    id: "6",
+    title: "Cybersecurity Specialist",
+    description:
+      "Learn ethical hacking, network security, and incident response to protect organizations from cyber threats.",
+    duration: "6 months",
+    students: 380,
+    rating: 4.9,
+    price: "$2,799",
+    image: "/placeholder.svg?height=250&width=400",
+    category: "IT Training",
+  },
+]
